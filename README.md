@@ -1,33 +1,26 @@
-# 🔍 RAG Document Q&A — Embeddings + FAISS + LLM
+# RAG Document Q&A
+Ask questions from your own documents using Retrieval Augmented Generation.
 
-Ask natural-language questions about your own documents using Retrieval Augmented Generation.
+## 🔍 What It Does
+- Loads PDF or TXT documents
+- Chunks text and creates embeddings
+- FAISS vector search for retrieval
+- LLM generates grounded answers
 
-## 📁 Folder Structure
-```
-4_rag_document_qa/
-├── rag.py            # Chunking → embeddings → FAISS → generation pipeline
-├── docs/             # Put your .txt or .pdf files here
-├── requirements.txt
-└── README.md
-```
+## 🤖 ML Model
+- SentenceTransformers (all-MiniLM-L6-v2)
+- FAISS IndexFlatIP for similarity search
+- Claude/OpenAI for answer generation
 
-## 🚀 Setup & Run
-```bash
-pip install -r requirements.txt
+## 🛠️ Technologies Used
+- Python
+- SentenceTransformers
+- FAISS
+- Anthropic / OpenAI API
 
-# (Optional) Add documents
-cp your_file.pdf docs/
-
-# Set API key for LLM-powered answers (optional)
-export ANTHROPIC_API_KEY=sk-ant-...
-
-# Run
+## ▶️ How to Run
+pip install sentence-transformers faiss-cpu anthropic pdfplumber
 python rag.py
-```
 
-## 🧠 What You'll Learn
-- Chunking strategies for documents
-- Sentence embeddings with sentence-transformers
-- FAISS vector similarity search
-- RAG pipeline end-to-end
-- Prompt engineering for grounded Q&A
+## 👩‍💻 Author
+Rajshree - ML Engineer | Python Developer
